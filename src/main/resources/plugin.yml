@@ -1,0 +1,7 @@
+name: GetOnlinePlayers
+version: '1.0-SNAPSHOT'
+main: top.haha44444.getOnlinePlayers.GetOnlinePlayers
+api-version: '1.21'
+load: STARTUP
+authors: [ haha44444 ]
+description: Get online players from backend server.

@@ -1,0 +1,5 @@
+target-server:
+  host: "localhost"
+  port: 25565
+pre-x-sec-update: 5
+debug-log: true
