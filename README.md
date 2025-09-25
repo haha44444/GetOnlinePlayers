@@ -1,5 +1,5 @@
 # GetOnlinePlayers
-
+* Paper plugin
 * Display the number of players retrieved from the target IP address on the current server.
 
 ## config:
